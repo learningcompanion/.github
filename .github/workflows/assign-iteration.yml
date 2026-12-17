@@ -20,7 +20,8 @@ jobs:
       - name: Checkout (for script file)
         uses: actions/checkout@v4
         with:
-          repository: your-org/.github
+          repository: learningcompanion/.github
+          token: ${{ secrets.PROJECT_TOKEN }}
           path: shared
           sparse-checkout: |
             scripts/assign-iteration.js
